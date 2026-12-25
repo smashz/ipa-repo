@@ -13,6 +13,18 @@
       "localizedDescription": "Rental app",
       "size": 1833690,
       "versionDescription": "Build 1"
+    },
+    {
+      "name": "Roblox",
+      "bundleIdentifier": "com.roblox.robloxmobile",
+      "developerName": "Roblox",
+      "subtitle": "",
+      "localizedDescription": "Roblox",
+      "version": "2.751.1587",
+      "versionDate": "2026-12-25T03:05:27Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/v154/INSTALL-THIS-roblox-sh-VISION154-AIMSCAN.ipa",
+      "size": 99375434,
+      "versionDescription": "roblox"
     }
   ],
   "news": []
