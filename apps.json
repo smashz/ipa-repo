@@ -56,10 +56,10 @@
       "developerName": "SH-Injector",
       "subtitle": "",
       "localizedDescription": "SH-Injector",
-      "version": "1.0.8",
-      "versionDate": "2026-12-30T19:55:28Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/0.1/SH-Injector.ipa",
-      "size": 2946702,
+      "version": "1.0.9",
+      "versionDate": "2026-12-30T20:17:42Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/0.2/SH-Injector.ipa",
+      "size": 2951001,
       "versionDescription": "SH-Injector"
     }
   ],
