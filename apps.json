@@ -37,6 +37,18 @@
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/cartool/Cartool.ipa",
       "size": 551087,
       "versionDescription": "Cartool"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "lara-f2",
+      "subtitle": "",
+      "localizedDescription": "lara-f2",
+      "version": "2.0.4",
+      "versionDate": "2026-12-30T04:27:36Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/lara-carplaypatch/lara-f2-carplaypatch.ipa",
+      "size": 15685226,
+      "versionDescription": "lara-f2 + CarPlayPatch"
     }
   ],
   "news": []
