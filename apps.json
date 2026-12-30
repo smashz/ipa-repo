@@ -25,6 +25,18 @@
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/v175/INSTALL-THIS-roblox-sh-VISION175-NOCACHE.ipa",
       "size": 99429740,
       "versionDescription": "roblox"
+    },
+    {
+      "name": "Cartool",
+      "bundleIdentifier": "com.smash.cartool",
+      "developerName": "Cartool",
+      "subtitle": "",
+      "localizedDescription": "Cartool",
+      "version": "1.0",
+      "versionDate": "2026-12-30T02:05:07Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/cartool/Cartool.ipa",
+      "size": 551087,
+      "versionDescription": "Cartool"
     }
   ],
   "news": []
