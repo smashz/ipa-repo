@@ -37,6 +37,18 @@
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/ipa/INSTALL-THIS-LeyTV-sh-VISION177.ipa",
       "size": 29173917,
       "versionDescription": "LeyTV"
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.example.jinsb",
+      "developerName": "jinsb",
+      "subtitle": "",
+      "localizedDescription": "jinsb",
+      "version": "2.0",
+      "versionDate": "2026-12-31T05:53:35Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/2.0/jinsb.ipa",
+      "size": 3812703,
+      "versionDescription": "jinsb"
     }
   ],
   "news": []
