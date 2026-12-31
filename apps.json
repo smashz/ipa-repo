@@ -1,43 +1,43 @@
 {
-  "name": "Smash LZ",
-  "identifier": "com.example.test.source",
-  "apps": [
-    {
-      "name": "Roblox",
-      "bundleIdentifier": "com.roblox.robloxmobile",
-      "developerName": "Roblox",
-      "subtitle": "",
-      "localizedDescription": "Roblox",
-      "version": "2.751.1587",
-      "versionDate": "2026-12-30T17:51:14Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/v177/INSTALL-THIS-roblox-sh-VISION177-DOMAIN.ipa",
-      "size": 99429757,
-      "versionDescription": "roblox"
-    },
-    {
-      "name": "SH-Injector",
-      "bundleIdentifier": "com.smash.shinjector",
-      "developerName": "SH-Injector",
-      "subtitle": "",
-      "localizedDescription": "SH-Injector",
-      "version": "1.3.46",
-      "versionDate": "2026-12-31T04:41:38Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/0.2/SH-Injector.ipa",
-      "size": 3099619,
-      "versionDescription": "SH-Injector"
-    },
-    {
-      "name": "LeyTV",
-      "bundleIdentifier": "com.keremdemirkol.LeyTV",
-      "developerName": "LeyTV",
-      "subtitle": "",
-      "localizedDescription": "LeyTV",
-      "version": "1.0.13",
-      "versionDate": "2026-12-31T01:41:46Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/ipa/com.keremdemirkol.LeyTV-1.0.13-Decrypted.ipa",
-      "size": 28759408,
-      "versionDescription": "LeyTV"
-    }
-  ],
-  "news": []
+ "name": "Smash LZ",
+ "identifier": "com.example.test.source",
+ "apps": [
+  {
+   "name": "Roblox",
+   "bundleIdentifier": "com.roblox.robloxmobile",
+   "developerName": "Roblox",
+   "subtitle": "",
+   "localizedDescription": "Roblox",
+   "version": "2.751.1587",
+   "versionDate": "2026-12-30T17:51:14Z",
+   "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/v177/INSTALL-THIS-roblox-sh-VISION177-DOMAIN.ipa",
+   "size": 99429757,
+   "versionDescription": "roblox"
+  },
+  {
+   "name": "jinsb",
+   "bundleIdentifier": "com.smash.shinjector",
+   "developerName": "jinsb",
+   "subtitle": "Tweak injection for iOS 27",
+   "localizedDescription": "jinsb 2.0 with app tweak injection",
+   "version": "2.0",
+   "versionDate": "2026-12-31T04:49:07Z",
+   "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/2.0/jinsb.ipa",
+   "size": 3099619,
+   "versionDescription": "jinsb 2.0 with tweak injection"
+  },
+  {
+   "name": "LeyTV",
+   "bundleIdentifier": "com.keremdemirkol.LeyTV",
+   "developerName": "LeyTV",
+   "subtitle": "",
+   "localizedDescription": "LeyTV",
+   "version": "1.0.13",
+   "versionDate": "2026-12-31T01:41:46Z",
+   "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/ipa/com.keremdemirkol.LeyTV-1.0.13-Decrypted.ipa",
+   "size": 28759408,
+   "versionDescription": "LeyTV"
+  }
+ ],
+ "news": []
 }
