@@ -37,18 +37,6 @@
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/2.0/jinsb.ipa",
       "size": 3870332,
       "versionDescription": "jinsb"
-    },
-    {
-      "name": "SH-Injection",
-      "bundleIdentifier": "com.smash.shinjector",
-      "developerName": "SH-Injection",
-      "subtitle": "",
-      "localizedDescription": "SH-Injection",
-      "version": "2.0",
-      "versionDate": "2026-12-31T06:48:31Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/SH-Injection-2.0/SH-Injector.ipa",
-      "size": 3102823,
-      "versionDescription": "SH-Injector"
     }
   ],
   "news": []
