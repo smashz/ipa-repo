@@ -15,18 +15,6 @@
       "versionDescription": "roblox"
     },
     {
-      "name": "jinsb",
-      "bundleIdentifier": "com.smash.shinjector",
-      "developerName": "jinsb",
-      "subtitle": "Tweak injection for iOS 27",
-      "localizedDescription": "jinsb 2.0 with app tweak injection",
-      "version": "2.0",
-      "versionDate": "2026-12-31T05:40:43Z",
-      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/2.0/jinsb.ipa",
-      "size": 3102823,
-      "versionDescription": "jinsb"
-    },
-    {
       "name": "LeyTV",
       "bundleIdentifier": "com.keremdemirkol.LeyTV",
       "developerName": "LeyTV",
