@@ -25,6 +25,18 @@
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/0.2/SH-Injector.ipa",
       "size": 3057053,
       "versionDescription": "SH-Injector"
+    },
+    {
+      "name": "LeyTV",
+      "bundleIdentifier": "com.keremdemirkol.LeyTV",
+      "developerName": "LeyTV",
+      "subtitle": "",
+      "localizedDescription": "LeyTV",
+      "version": "1.0.13",
+      "versionDate": "2026-12-31T01:41:46Z",
+      "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/ipa/com.keremdemirkol.LeyTV-1.0.13-Decrypted.ipa",
+      "size": 28759408,
+      "versionDescription": "LeyTV"
     }
   ],
   "news": []
