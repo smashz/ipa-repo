@@ -20,11 +20,11 @@
       "developerName": "jinsb",
       "subtitle": "Tweak injection for iOS 27",
       "localizedDescription": "jinsb 2.0 with app tweak injection",
-      "version": "2.0",
-      "versionDate": "2026-12-31T04:49:07Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-31T05:16:34Z",
       "downloadURL": "https://github.com/smashz/ipa-repo/releases/download/2.0/jinsb.ipa",
-      "size": 3099619,
-      "versionDescription": "jinsb 2.0 with tweak injection"
+      "size": 3102824,
+      "versionDescription": "jinsb"
     },
     {
       "name": "LeyTV",
